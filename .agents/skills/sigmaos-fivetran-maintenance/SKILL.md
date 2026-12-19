@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fivetran-maintenance
-description: Maintain SigmaOS-fivetran (system): Fivetran automated data pipeline connector for SigmaOS
+description: "Maintain SigmaOS-fivetran (system): Fivetran automated data pipeline connector for SigmaOS"
 ---
 
 # SigmaOS-fivetran Maintenance & Parity Skill
